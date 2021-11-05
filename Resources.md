@@ -1,10 +1,8 @@
-# Resources
-
 Helpful resources to get started.
 
-## LabRAD
+# LabRAD
 
-### Code
+## Code
 * Official LabRAD Repositories:
     * https://github.com/labrad
     * LabRAD manager: https://github.com/labrad/scalabrad
@@ -24,14 +22,14 @@ Helpful resources to get started.
     Needed to run ScriptScanner.
     Requires Cython.
 
-### Documentation
+## Documentation
 
 * LabRAD documentation by the UCs: https://github.com/AMOLabRAD/AMOLabRAD/wiki
 * Markus Ansmann thesis: https://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf
 
-## ARTIQ
+# ARTIQ
 
-### Code
+## Code
 * Official ARTIQ Repositories:
     * M-Labs Github: https://github.com/m-labs/artiq/
     * Sinara Github: https://github.com/sinara-hw
@@ -62,7 +60,7 @@ Helpful resources to get started.
 
 * Hemmerling Group (UC Riverside): https://github.com/hemmerlinglab
 
-### Documentation
+## Documentation
 * M-Labs Github Issues: https://github.com/m-labs/artiq/issues
 * M-Labs Forum: https://forum.m-labs.hk/
 * General M-Labs Resources: https://m-labs.hk/experiment-control/resources/
@@ -71,7 +69,7 @@ Helpful resources to get started.
 * Oxford: https://oxfordiontrapgroup.github.io/
 * Jayich Group (UCSB): https://github.com/Jayich-Lab/artiq/wiki
 
-## Tools
+# Tools
 * Package Managers:
 
     * Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
@@ -93,18 +91,18 @@ Helpful resources to get started.
 
     Helpful for editing/creating wikis.
 
-## Hardware
+# Hardware
 
-### General
+## General
 * Basics of GPIB: https://www.contec.com/support/basic-knowledge/daq-control/gpib-communication/
 * Choosing the right device interface:
     * https://www.microlink.co.uk/link.html
     * https://www.ni.com/pdf/testsummit/us/Bus.pdf
 
-### Devices
+## Devices
 * Toptica Python SDK: https://toptica.github.io/python-lasersdk/index.html#toptica-python-laser-sdk-documentation
 
-### Berkeley Pulse Sequencer
+## Berkeley Pulse Sequencer
 * Github Repository: https://github.com/HaeffnerLab/Haeffner-Lab-FPGA
 * Thaned Pruttivarasin Thesis: https://ions.berkeley.edu/publications/pruttivarasin-thesis.pdf
 
