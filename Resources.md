@@ -74,11 +74,11 @@ Helpful resources to get started.
 
     * Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
 
-    Needed for ARTIQ.
+        Needed for ARTIQ.
 
     * Nix Basics: https://nixos.org/manual/nix/stable/
 
-    Needed for ARTIQ.
+        Needed for ARTIQ.
 
 
 * Git Basics: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
