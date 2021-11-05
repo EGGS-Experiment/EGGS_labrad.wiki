@@ -1,9 +1,9 @@
-[Home](https://github.com/EGGS-Experiment/EGGS_labrad/wiki)
+* [Home](https://github.com/EGGS-Experiment/EGGS_labrad/wiki)
 
-LabRAD
+* LabRAD
     * [Getting Started](https://github.com/EGGS-Experiment/EGGS_labrad/wiki/Getting-Started)
 
-ARTIQ
-    [Flashing Devices](https://github.com/EGGS-Experiment/EGGS_labrad/wiki/Flashing-FPGAs)
+* ARTIQ
+    * [Flashing Devices](https://github.com/EGGS-Experiment/EGGS_labrad/wiki/Flashing-FPGAs)
 
-[Resources](https://github.com/EGGS-Experiment/EGGS_labrad/wiki/Resources)
+* [Resources](https://github.com/EGGS-Experiment/EGGS_labrad/wiki/Resources)
