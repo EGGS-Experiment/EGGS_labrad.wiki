@@ -6,12 +6,17 @@ Helpful resources to get started.
 
 ### Code
 
-* Official LabRAD repository: https://github.com/labrad/pylabrad/wiki
+* Official LabRAD repository: https://github.com/labrad
 * LabRAD manager: https://github.com/labrad/scalabrad
 * LabRAD Web GUI: https://github.com/labrad/scalabrad-web
+* Helpful LabRAD Servers: https://github.com/labrad/servers
+
+    Contains Data Vault, Direct Ethernet Server, GPIB Device Manager, GPIB Server and Serial Server.
+    Note: still written in Python 2.
+
 * Haeffner group (UC Berkeley): https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools
 
-fd
+    Contains ScriptScanner, RealSimpleGrapher, 
 
 * Campbell Group (UCLA): https://github.com/CampbellGroup/common/tree/master/lib
 * Hudson Group (Barium Experiment, UCLA): https://github.com/barium-project/barium
@@ -50,10 +55,19 @@ fd
 
 * Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
 * Git Basics: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
-* Opal Kelly FPGA SDK Documentation: https://docs.opalkelly.com/display/FPSDK/System+Design
 * Nix Basics: https://nixos.org/manual/nix/stable/
 * Batch Scripting: https://www.tutorialspoint.com/batch_script/batch_script_commands.htm
 * PyQt5 Documentation: https://doc.qt.io/qtforpython-5/contents.html
-* Toptica Python SDK: https://toptica.github.io/python-lasersdk/index.html#toptica-python-laser-sdk-documentation
+* Markdown Basics: https://www.markdownguide.org/basic-syntax/
 
+## Devices
+
+* Berkeley Pulse Sequencer:
+* Thaned Pruttivarasin Thesis: 
+* Opal Kelly FPGA SDK Documentation: https://docs.opalkelly.com/display/FPSDK/System+Design
+* Toptica Python SDK: https://toptica.github.io/python-lasersdk/index.html#toptica-python-laser-sdk-documentation
+* Basics of GPIB: https://www.contec.com/support/basic-knowledge/daq-control/gpib-communication/
+* Choosing the right device interface:
+    * https://www.microlink.co.uk/link.html
+    * https://www.ni.com/pdf/testsummit/us/Bus.pdf
 
