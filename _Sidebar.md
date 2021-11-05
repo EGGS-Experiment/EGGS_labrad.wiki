@@ -1,1 +1,7 @@
-th1
+Home
+
+LabRAD
+
+ARTIQ
+
+Resources
