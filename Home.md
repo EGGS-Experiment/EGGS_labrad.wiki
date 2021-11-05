@@ -1,1 +1,1 @@
-Welcome to the EGGS_labrad wiki!
+This wiki contains concepts and issues our experiment faces with experimental control.
