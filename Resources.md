@@ -5,7 +5,6 @@ Helpful resources to get started.
 ## LabRAD
 
 ### Code
-
 * Official LabRAD Repositories:
     * https://github.com/labrad
     * LabRAD manager: https://github.com/labrad/scalabrad
@@ -33,21 +32,37 @@ Helpful resources to get started.
 ## ARTIQ
 
 ### Code
-
 * Official ARTIQ Repositories:
     * M-Labs Github: https://github.com/m-labs/artiq/
     * Sinara Github: https://github.com/sinara-hw
     * QUARTIQ Github: https://github.com/quartiq
+    * SiPyCo: https://github.com/m-labs/sipyco
+
+        M-Labs' in-house networking protocol. Started off as artiq.protocols and spun off in ARTIQ v5.
+
+* ndscan (Oxford): https://github.com/OxfordIonTrapGroup/ndscan
+
+    Used to scan experiments over an arbitrary number of variables.
+
+* oxart-devices (Oxford): https://github.com/OxfordIonTrapGroup/oxart-devices
+
+    Device drivers for ARTIQ using SiPyCo.
+
+* DAX (Duke): https://gitlab.com/duke-artiq/dax/
+
+    Duke ARTIQ eXtensions (DAX). Comprehensive library that extends ARTIQ's capabilities.
+
+* Haeffner Group (UC Berkeley): https://github.com/HaeffnerLab/artiq-work-lattice
+
+    Useful reference in integrating ARTIQ with LabRAD.
 
 * Jayich Group (UCSB): https://github.com/Jayich-Lab/artiq
-* ndscan (Oxford): https://github.com/OxfordIonTrapGroup/ndscan
-* oxart-devices (Oxford): https://github.com/OxfordIonTrapGroup/oxart-devices
-* DAX (Duke): https://gitlab.com/duke-artiq/dax/
-* Haeffner Group (UC Berkeley): https://github.com/HaeffnerLab/artiq-work-lattice
+
+    Another useful reference in integrating ARTIQ with LabRAD.
+
 * Hemmerling Group (UC Riverside): https://github.com/hemmerlinglab
 
 ### Documentation
-
 * M-Labs Github Issues: https://github.com/m-labs/artiq/issues
 * M-Labs Forum: https://forum.m-labs.hk/
 * General M-Labs Resources: https://m-labs.hk/experiment-control/resources/
@@ -57,7 +72,6 @@ Helpful resources to get started.
 * Jayich Group (UCSB): https://github.com/Jayich-Lab/artiq/wiki
 
 ## Tools
-
 * Package Managers:
 
     * Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
@@ -82,7 +96,6 @@ Helpful resources to get started.
 ## Hardware
 
 ### General
-
 * Basics of GPIB: https://www.contec.com/support/basic-knowledge/daq-control/gpib-communication/
 * Choosing the right device interface:
     * https://www.microlink.co.uk/link.html
