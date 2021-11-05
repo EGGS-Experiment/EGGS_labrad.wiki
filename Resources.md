@@ -1,5 +1,7 @@
 # Resources
 
+Helpful resources to get started.
+
 ## LabRAD
 
 ### Code
@@ -8,6 +10,9 @@
 * LabRAD manager: https://github.com/labrad/scalabrad
 * LabRAD Web GUI: https://github.com/labrad/scalabrad-web
 * Haeffner group (UC Berkeley): https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools
+
+fd
+
 * Campbell Group (UCLA): https://github.com/CampbellGroup/common/tree/master/lib
 * Hudson Group (Barium Experiment, UCLA): https://github.com/barium-project/barium
 * TreeDict (maintained by Jayich Group, UCSB): https://github.com/Jayich-Lab/treedict
