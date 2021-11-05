@@ -6,13 +6,14 @@ Helpful resources to get started.
 
 ### Code
 
-* Official LabRAD repository: https://github.com/labrad
-* LabRAD manager: https://github.com/labrad/scalabrad
-* LabRAD Web GUI: https://github.com/labrad/scalabrad-web
-* Helpful LabRAD Servers: https://github.com/labrad/servers
+* Official LabRAD repositories:
+    * https://github.com/labrad
+    * LabRAD manager: https://github.com/labrad/scalabrad
+    * LabRAD Web GUI: https://github.com/labrad/scalabrad-web
+    * Helpful LabRAD Servers: https://github.com/labrad/servers
 
-    Contains Data Vault, Direct Ethernet Server, GPIB Device Manager, GPIB Server and Serial Server.
-    Note: still written in Python 2.
+        Contains Data Vault, Direct Ethernet Server, GPIB Device Manager, GPIB Server and Serial Server.
+        Note: still written in Python 2.
 
 * Haeffner group (UC Berkeley): https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools
 
