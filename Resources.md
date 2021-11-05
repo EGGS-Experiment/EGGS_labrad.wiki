@@ -6,22 +6,24 @@ Helpful resources to get started.
 
 ### Code
 
-* Official LabRAD repositories:
+* Official LabRAD Repositories:
     * https://github.com/labrad
     * LabRAD manager: https://github.com/labrad/scalabrad
     * LabRAD Web GUI: https://github.com/labrad/scalabrad-web
     * Helpful LabRAD Servers: https://github.com/labrad/servers
 
-            Contains Data Vault, Direct Ethernet Server, GPIB Device Manager, GPIB Server and Serial Server.
-            Note: still written in Python 2.
+        Contains Data Vault, Direct Ethernet Server, GPIB Device Manager, GPIB Server and Serial Server.
+        Note: still written in Python 2.
 
 * Haeffner group (UC Berkeley): https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools
 
-    Contains ScriptScanner, RealSimpleGrapher, 
+    Contains ScriptScanner and RealSimpleGrapher.
 
 * Campbell Group (UCLA): https://github.com/CampbellGroup/common/tree/master/lib
 * Hudson Group (Barium Experiment, UCLA): https://github.com/barium-project/barium
 * TreeDict (maintained by Jayich Group, UCSB): https://github.com/Jayich-Lab/treedict
+    Needed to run ScriptScanner.
+    Requires Cython.
 
 ### Documentation
 
@@ -32,9 +34,11 @@ Helpful resources to get started.
 
 ### Code
 
-* M-Labs Github: https://github.com/m-labs/artiq/
-* Sinara Github: https://github.com/sinara-hw
-* QUARTIQ Github: https://github.com/quartiq
+* Official ARTIQ Repositories:
+    * M-Labs Github: https://github.com/m-labs/artiq/
+    * Sinara Github: https://github.com/sinara-hw
+    * QUARTIQ Github: https://github.com/quartiq
+
 * Jayich Group (UCSB): https://github.com/Jayich-Lab/artiq
 * ndscan (Oxford): https://github.com/OxfordIonTrapGroup/ndscan
 * oxart-devices (Oxford): https://github.com/OxfordIonTrapGroup/oxart-devices
