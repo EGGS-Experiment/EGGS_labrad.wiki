@@ -58,21 +58,48 @@ Helpful resources to get started.
 
 ## Tools
 
-* Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
+* Package Managers:
+
+    * Conda Basics: https://docs.conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
+
+    Needed for ARTIQ.
+
+    * Nix Basics: https://nixos.org/manual/nix/stable/
+
+    Needed for ARTIQ.
+
+
 * Git Basics: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
-* Nix Basics: https://nixos.org/manual/nix/stable/
 * Batch Scripting: https://www.tutorialspoint.com/batch_script/batch_script_commands.htm
 * PyQt5 Documentation: https://doc.qt.io/qtforpython-5/contents.html
+
+    Needed to create Clients/GUIs.
+
 * Markdown Basics: https://www.markdownguide.org/basic-syntax/
 
-## Devices
+    Helpful for editing/creating wikis.
 
-* Berkeley Pulse Sequencer:
-* Thaned Pruttivarasin Thesis: 
-* Opal Kelly FPGA SDK Documentation: https://docs.opalkelly.com/display/FPSDK/System+Design
-* Toptica Python SDK: https://toptica.github.io/python-lasersdk/index.html#toptica-python-laser-sdk-documentation
+## Hardware
+
+### General
+
 * Basics of GPIB: https://www.contec.com/support/basic-knowledge/daq-control/gpib-communication/
 * Choosing the right device interface:
     * https://www.microlink.co.uk/link.html
     * https://www.ni.com/pdf/testsummit/us/Bus.pdf
+
+### Devices
+* Toptica Python SDK: https://toptica.github.io/python-lasersdk/index.html#toptica-python-laser-sdk-documentation
+
+### Berkeley Pulse Sequencer
+* Github Repository: https://github.com/HaeffnerLab/Haeffner-Lab-FPGA
+* Thaned Pruttivarasin Thesis: https://ions.berkeley.edu/publications/pruttivarasin-thesis.pdf
+
+    Thaned Pruttivarasin created an FPGA Pulse Sequencer in use at UC Berkeley, RIKEN, and UCLA
+
+* Publication: https://arxiv.org/abs/1507.03122 
+* Opal Kelly FPGA SDK Documentation: https://docs.opalkelly.com/display/FPSDK/System+Design
+
+    Needed to interface with FPGA.
+
 
